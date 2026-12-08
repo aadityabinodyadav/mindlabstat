@@ -1,21 +1,15 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Mind Lab Educational Institute
 
-# Run and deploy your AI Studio app
+Static website for Mind Lab Educational Institute, hosted with GitHub Pages.
 
-This contains everything you need to run your app locally.
+## Published website
 
-View your app in AI Studio: https://ai.studio/apps/fde13c76-3a7f-42bd-88d6-6c54f91e50fa
+The deployable static files are in the `docs/` directory.
 
-## Run Locally
+## Local development
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```sh
+npm install
+npm run dev
+```
 # mindlabstatic
