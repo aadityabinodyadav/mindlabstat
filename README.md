@@ -1,10 +1,11 @@
-# Mind Lab Educational Institute
+# mindlabstat
 
-Static website for Mind Lab Educational Institute, hosted with GitHub Pages.
+Static website for Mind Lab Educational Institute.
 
-## Published website
+## GitHub Pages
 
-The deployable static files are in the `docs/` directory.
+The deployable website is in `docs/`. In the repository's GitHub Pages settings, select
+the `main` branch and `/docs` as the publishing source.
 
 ## Local development
 
@@ -12,4 +13,7 @@ The deployable static files are in the `docs/` directory.
 npm install
 npm run dev
 ```
+
+To rebuild the published site, run `npm run build` and copy the generated `dist/`
+contents into `docs/`.
 # mindlabstatic
