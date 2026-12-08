@@ -85,14 +85,14 @@ export interface TransitRoute {
 }
 
 export const IMAGES = {
-  logo: '/src/assets/images/mindlab-logo.png',
-  emblem: '/src/assets/images/mindlab-emblem.png',
-  campusHero: '/src/assets/images/school_campus_hero_1796384714471.jpg',
-  libraryHall: '/src/assets/images/school_library_hall_1796384714718.jpg',
-  scienceLab: '/src/assets/images/school_science_lab_1796384714714.jpg',
-  artStudio: '/src/assets/images/school_art_studio_1796384718998.jpg',
-  athleticsField: '/src/assets/images/school_athletics_field_1796384716265.jpg',
-  auditorium: '/src/assets/images/school_auditorium_1796384723389.jpg',
+  logo: './src/assets/images/mindlab-logo.png',
+  emblem: './src/assets/images/mindlab-emblem.png',
+  campusHero: './src/assets/images/school_campus_hero_1796384714471.jpg',
+  libraryHall: './src/assets/images/school_library_hall_1796384714718.jpg',
+  scienceLab: './src/assets/images/school_science_lab_1796384714714.jpg',
+  artStudio: './src/assets/images/school_art_studio_1796384718998.jpg',
+  athleticsField: './src/assets/images/school_athletics_field_1796384716265.jpg',
+  auditorium: './src/assets/images/school_auditorium_1796384723389.jpg',
 } as const;
 
 export const DEFAULT_SCHOOL_CONFIG: SchoolConfig = {
@@ -129,7 +129,7 @@ export const TEACHERS: TeacherProfile[] = [
     role: 'Senior Faculty Member',
     address: 'Kalyanpur-4, Siraha',
     areaGroup: 'Kalyanpur',
-    photo: '/src/assets/images/teachers/teacher-14.jpg',
+    photo: './src/assets/images/teachers/teacher-14.jpg',
     exportPhotoFilename: 'images/teachers/teacher-14.jpg',
   },
   {
@@ -159,7 +159,7 @@ export const TEACHERS: TeacherProfile[] = [
     role: 'Faculty Member',
     address: 'Kalyanpur-11, Siraha',
     areaGroup: 'Kalyanpur',
-    photo: '/src/assets/images/teachers/teacher-11.jpg',
+    photo: './src/assets/images/teachers/teacher-11.jpg',
     exportPhotoFilename: 'images/teachers/teacher-11.jpg',
   },
   {
@@ -169,7 +169,7 @@ export const TEACHERS: TeacherProfile[] = [
     role: 'Faculty Member',
     address: 'Nagrain-6',
     areaGroup: 'Mirchaiya & Nagrain',
-    photo: '/src/assets/images/teachers/teacher-3.jpg',
+    photo: './src/assets/images/teachers/teacher-3.jpg',
     exportPhotoFilename: 'images/teachers/teacher-3.jpg',
   },
   {
@@ -179,7 +179,7 @@ export const TEACHERS: TeacherProfile[] = [
     role: 'Faculty Member',
     address: 'Kalyanpur-1, Siraha',
     areaGroup: 'Kalyanpur',
-    photo: '/src/assets/images/teachers/teacher-10.jpg',
+    photo: './src/assets/images/teachers/teacher-10.jpg',
     exportPhotoFilename: 'images/teachers/teacher-10.jpg',
   },
   {
@@ -189,7 +189,7 @@ export const TEACHERS: TeacherProfile[] = [
     role: 'Faculty Member',
     address: 'Kalyanpur-4, Siraha',
     areaGroup: 'Kalyanpur',
-    photo: '/src/assets/images/teachers/teacher-12.jpg',
+    photo: './src/assets/images/teachers/teacher-12.jpg',
     exportPhotoFilename: 'images/teachers/teacher-12.jpg',
   },
   {
@@ -199,7 +199,7 @@ export const TEACHERS: TeacherProfile[] = [
     role: 'Faculty Member',
     address: 'Kalyanpur-1, Siraha',
     areaGroup: 'Kalyanpur',
-    photo: '/src/assets/images/teachers/teacher-5.jpg',
+    photo: './src/assets/images/teachers/teacher-5.jpg',
     exportPhotoFilename: 'images/teachers/teacher-5.jpg',
   },
   {
@@ -209,7 +209,7 @@ export const TEACHERS: TeacherProfile[] = [
     role: 'Faculty Member',
     address: 'Kalyanpur-8, Siraha',
     areaGroup: 'Kalyanpur',
-    photo: '/src/assets/images/teachers/teacher-13.jpg',
+    photo: './src/assets/images/teachers/teacher-13.jpg',
     exportPhotoFilename: 'images/teachers/teacher-13.jpg',
   },
   {
@@ -219,7 +219,7 @@ export const TEACHERS: TeacherProfile[] = [
     role: 'Faculty Member',
     address: 'Kalyanpur-11, Siraha',
     areaGroup: 'Kalyanpur',
-    photo: '/src/assets/images/teachers/teacher-6.jpg',
+    photo: './src/assets/images/teachers/teacher-6.jpg',
     exportPhotoFilename: 'images/teachers/teacher-6.jpg',
   },
   {
@@ -229,7 +229,7 @@ export const TEACHERS: TeacherProfile[] = [
     role: 'Faculty Member',
     address: 'Kalyanpur-10, Siraha',
     areaGroup: 'Kalyanpur',
-    photo: '/src/assets/images/teachers/teacher-15.jpg',
+    photo: './src/assets/images/teachers/teacher-15.jpg',
     exportPhotoFilename: 'images/teachers/teacher-15.jpg',
   },
   {
@@ -239,7 +239,7 @@ export const TEACHERS: TeacherProfile[] = [
     role: 'Faculty Member',
     address: 'Kalyanpur-4, Siraha',
     areaGroup: 'Kalyanpur',
-    photo: '/src/assets/images/teachers/teacher-2.jpg',
+    photo: './src/assets/images/teachers/teacher-2.jpg',
     exportPhotoFilename: 'images/teachers/teacher-2.jpg',
   },
   {
@@ -249,7 +249,7 @@ export const TEACHERS: TeacherProfile[] = [
     role: 'Faculty Member',
     address: 'Kalyanpur-8, Siraha',
     areaGroup: 'Kalyanpur',
-    photo: '/src/assets/images/teachers/teacher-9.jpg',
+    photo: './src/assets/images/teachers/teacher-9.jpg',
     exportPhotoFilename: 'images/teachers/teacher-9.jpg',
   },
   {
@@ -259,7 +259,7 @@ export const TEACHERS: TeacherProfile[] = [
     role: 'Faculty Member',
     address: 'Kalyanpur-1, Siraha',
     areaGroup: 'Kalyanpur',
-    photo: '/src/assets/images/teachers/teacher-16.jpg',
+    photo: './src/assets/images/teachers/teacher-16.jpg',
     exportPhotoFilename: 'images/teachers/teacher-16.jpg',
   },
 ];
