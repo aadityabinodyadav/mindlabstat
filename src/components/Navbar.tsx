@@ -35,9 +35,6 @@ export function Navbar({
 
   return (
     <header className="sticky top-0 z-30 border-b border-[#E5DDD0] bg-[#FAF7F2]/95 backdrop-blur-md">
-      {/* Subtle Nepali Dhaka-weave geometric top trim */}
-      <div className="dhaka-ribbon" aria-hidden="true" />
-
       <div className="mx-auto flex h-[74px] max-w-[1200px] items-center justify-between gap-3 px-4 sm:px-6 lg:gap-6 lg:px-8">
         {/* Zone 1: Mind Lab Official Emblem + Bilingual Wordmark */}
         <a
